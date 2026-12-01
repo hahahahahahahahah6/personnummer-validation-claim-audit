@@ -1,0 +1,15 @@
+LICENSE
+MANIFEST.in
+README.md
+pyproject.toml
+personnummer_validation_claim_audit/__init__.py
+personnummer_validation_claim_audit/__main__.py
+personnummer_validation_claim_audit/audit.py
+personnummer_validation_claim_audit/phrases.py
+personnummer_validation_claim_audit.egg-info/PKG-INFO
+personnummer_validation_claim_audit.egg-info/SOURCES.txt
+personnummer_validation_claim_audit.egg-info/dependency_links.txt
+personnummer_validation_claim_audit.egg-info/entry_points.txt
+personnummer_validation_claim_audit.egg-info/top_level.txt
+tests/__init__.py
+tests/test_audit.py
