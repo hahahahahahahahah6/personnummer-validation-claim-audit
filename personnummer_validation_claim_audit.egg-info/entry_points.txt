@@ -1,0 +1,2 @@
+[console_scripts]
+personnummer-validation-claim-audit = personnummer_validation_claim_audit.audit:main
